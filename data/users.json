@@ -1,0 +1,46 @@
+{
+    "users" : [
+        {
+            "id": 1,
+            "name": "John Doe",
+            "surename": "Doe",
+            "email": "john.doe@example.com",
+            "issuedBooks" : "3",
+            "returnDate" : "2024-07-01",
+            "subscriptionType" : "Standard",
+            "subscriptionDate" : "2024-06-01"
+        },
+
+        {
+            "id": 2,
+            "name": "Jane Smith",
+            "surename": "Smith",
+            "email": "jane.smith@example.com",
+            "issuedBooks" : "1",
+            "returnDate" : "2024-06-30",
+            "subscriptionType" : "Premium",
+            "subscriptionDate" : "2024-06-01"
+
+        },
+
+        {
+            "id": 3,
+            "name": "Alice Johnson",
+            "surename": "Johnson",
+            "email": "alice.johnson@example.com",
+            "issuedBooks" : "2",
+            "returnDate" : "2024-07-15", 
+            "subscriptionType" : "Standard",
+            "subscriptionDate" : "2024-06-15"   
+        },
+
+        {
+            "id": 4,
+            "name": "Bob Brown",
+            "surename": "Brown",
+            "email": "bob.brown@example.com",
+            "subscriptionType" : "Premium",
+            "subscriptionDate" : "2024-06-20"
+        }
+    ]
+}
