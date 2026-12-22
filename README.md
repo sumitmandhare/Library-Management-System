@@ -21,13 +21,13 @@ GET: Get a user subscription details by their ID
 
 
 ## /books
-GET: Get all the books in the system
-POST: Add a new book to the system
+GET: Get all the list of books in the system
+POST: Create/Register new book
 
 ## /books/{id}
-GET: Get a book by its ID
-PUT: Update a book by its ID
-DELETE: Delete a book by its ID
+GET: Get a book by their ID
+PUT: Updating a book by their ID
+DELETE: Deleting a book by their ID 
 
 ## /books/issued
 GET: Get all the issued books
@@ -51,7 +51,15 @@ GET: Get all issued book with their fine amount
 2. npm install express
 3. npm i nodemon --save-dev
 
-4. npm run dev
+4. npm run dev --> to start the application
 
 To restore node module and package-lock.json
 --> npm i / npm install
+
+
+<!-- To add on gitHub -->
+5. git status
+6. git add .
+7. git status
+8. git commit -m "Initial set up"
+9. git push
