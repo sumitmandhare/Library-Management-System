@@ -1,7 +1,7 @@
 {
     "users" : [
         {
-            "id": 1,
+            "id": "1",
             "name": "John Doe",
             "surename": "Doe",
             "email": "john.doe@example.com",
@@ -12,7 +12,7 @@
         },
 
         {
-            "id": 2,
+            "id": "2",
             "name": "Jane Smith",
             "surename": "Smith",
             "email": "jane.smith@example.com",
@@ -24,7 +24,7 @@
         },
 
         {
-            "id": 3,
+            "id": "3",
             "name": "Alice Johnson",
             "surename": "Johnson",
             "email": "alice.johnson@example.com",
@@ -35,7 +35,7 @@
         },
 
         {
-            "id": 4,
+            "id": "3",
             "name": "Bob Brown",
             "surename": "Brown",
             "email": "bob.brown@example.com",
